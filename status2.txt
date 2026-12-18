@@ -1,0 +1,20 @@
+== wslog
+WebSocket server settings:
+  - Listen on :6080
+  - Web server. Web root: /usr/share/novnc
+  - No SSL/TLS support (no cert file)
+  - proxying from :6080 to localhost:5901
+127.0.0.1 - - [18/Dec/2026 12:25:34] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 12:25:34] 127.0.0.1: Plain non-SSL (ws://) WebSocket connection
+127.0.0.1 - - [18/Dec/2026 12:25:34] 127.0.0.1: Path: '/websockify'
+127.0.0.1 - - [18/Dec/2026 12:25:34] connecting to: localhost:5901
+127.0.0.1 - - [18/Dec/2026 12:26:27] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 12:26:28] 127.0.0.1: Plain non-SSL (ws://) WebSocket connection
+127.0.0.1 - - [18/Dec/2026 12:26:28] 127.0.0.1: Path: '/websockify'
+127.0.0.1 - - [18/Dec/2026 12:26:28] connecting to: localhost:5901
+== bootlog
+[12:22:42] boot-start
+[12:23:36] boot-start
+[12:25:08] boot-start
+== xvnc
+33609 /usr/bin/Xvnc :1 -geometry 1366x768 -depth 24 -rfbauth /home/codespace/.vnc/passwd -SecurityTypes VncAuth -alwaysshared -localhost=1 -auth /var/lib/xdm/authdir/authfiles/A:1-yRF4sK
