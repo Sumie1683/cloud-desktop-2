@@ -1,0 +1,5 @@
+{
+  "task.allowAutomaticTasks": "on",
+  "task.saveBeforeRun": "never",
+  "security.workspace.trust.enabled": false
+}

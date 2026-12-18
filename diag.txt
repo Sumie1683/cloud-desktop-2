@@ -1,0 +1,7 @@
+== Xvnc
+7264 /usr/bin/Xvnc :1 -geometry 1366x768 -depth 24 -rfbauth /home/codespace/.vnc/passwd -SecurityTypes VncAuth -alwaysshared -localhost=1 -auth /var/lib/xdm/authdir/authfiles/A:1-5Pe70l
+== ports
+LISTEN 0      100          0.0.0.0:6080       0.0.0.0:*          
+LISTEN 0      5          127.0.0.1:5901       0.0.0.0:*          
+LISTEN 0      5              [::1]:5901          [::]:*          
+== xdmlog

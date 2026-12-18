@@ -1,0 +1,44 @@
+== windows
+
+
+
+
+
+
+
+
+
+Xfwm4
+桌面
+
+xfce4-panel
+
+xfce4-panel
+
+xfce4-panel
+
+
+
+wrapper-2.0
+
+wrapper-2.0
+
+
+== desktop
+ls: cannot access '/home/office/Desktop/': Permission denied
+/home/codespace/Desktop/:
+total 8
+-rwxr-xr-x 1 codespace codespace 180 Dec 13 14:10 cloudpc-stop.desktop
+-rwxr-xr-x 1 codespace codespace 183 Dec 18 12:04 应用商店.desktop
+== stop script
+#!/bin/bash
+NAME=${CODESPACE_NAME:-ubiquitous-waddle-6v7xqp99pr99cr7gp}
+if ! zenity --question --title=关闭云电脑 --text="确定关闭这台云电脑吗？关闭后网页会立即断开，下次要在 tinyurl.com/sumie-cs 点 Start 重新开机。" --ok-label=关闭 --cancel-label=取消; then exit 0; fi
+nohup gh codespace stop -c "$NAME" >/tmp/cloudpc-stop.log 2>&1 &
+sleep 2
+zenity --info --title=正在关闭 --text="已发送关闭指令，约 10 秒后页面断开。" --timeout=8
+== procs
+4836 /usr/bin/python3 /usr/bin/websockify --web=/usr/share/novnc 6080 localhost:5901
+7781 /usr/bin/python3 /usr/bin/websockify --web=/usr/share/novnc 6080 localhost:5901
+8416 xfce4-session
+8563 xfwm4

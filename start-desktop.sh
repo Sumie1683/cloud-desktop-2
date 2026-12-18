@@ -1,4 +1,5 @@
 #!/bin/bash
+echo "[$(date +%H:%M:%S)] boot-start" >> /tmp/desktop-boot.log
 export WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS=1
 export LANG=zh_CN.UTF-8
 sudo rm -f /var/run/xdm.pid
