@@ -1,0 +1,9 @@
+== ws-handshake
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: HSmrc0sMlYUkAGmm5OPpG2HaGWk=
+
+
+== ports
+	6080	public	https://ubiquitous-waddle-6v7xqp99pr99cr7gp-6080.app.github.dev
