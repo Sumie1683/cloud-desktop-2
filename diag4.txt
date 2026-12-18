@@ -1,0 +1,8 @@
+]633;E;echo "== bootlog";f1fb50c1-2a31-4be8-8a43-3cf85f80f24f]633;C== bootlog
+cat: /tmp/desktop-boot.log: No such file or directory
+== now
+12:16:58
+== port
+LISTEN 0      100          0.0.0.0:6080       0.0.0.0:*          
+== taskout
+-rw-r--rw- 1 codespace codespace 0 Dec 18 12:02 /tmp/xdm-out.log

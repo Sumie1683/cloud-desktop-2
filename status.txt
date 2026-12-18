@@ -1,0 +1,19 @@
+== xvnc
+33609 /usr/bin/Xvnc :1 -geometry 1366x768 -depth 24 -rfbauth /home/codespace/.vnc/passwd -SecurityTypes VncAuth -alwaysshared -localhost=1 -auth /var/lib/xdm/authdir/authfiles/A:1-yRF4sK
+== ports
+LISTEN 0      100          0.0.0.0:6080       0.0.0.0:*          
+LISTEN 0      5          127.0.0.1:5901       0.0.0.0:*          
+LISTEN 0      5              [::1]:5901          [::]:*          
+== xdmlog
+== wslog
+  - No SSL/TLS support (no cert file)
+  - proxying from :6080 to localhost:5901
+127.0.0.1 - - [18/Dec/2026 12:25:34] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 12:25:34] 127.0.0.1: Plain non-SSL (ws://) WebSocket connection
+127.0.0.1 - - [18/Dec/2026 12:25:34] 127.0.0.1: Path: '/websockify'
+127.0.0.1 - - [18/Dec/2026 12:25:34] connecting to: localhost:5901
+== script
+#!/bin/bash
+echo "[$(date +%H:%M:%S)] boot-start" >> /tmp/desktop-boot.log
+export WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS=1
+export LANG=zh_CN.UTF-8
