@@ -1,0 +1,8 @@
+== port
+{
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "404"
+}
+== mode
+-rw------- 1 root root 101 Dec 20 06:01 /etc/cloudpc/env
