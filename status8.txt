@@ -1,0 +1,19 @@
+== script
+#!/bin/bash
+echo "[$(date +%H:%M:%S)] boot-start" >> /tmp/desktop-boot.log
+export WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS=1
+export LANG=zh_CN.UTF-8
+if [ -n "$GITHUB_TOKEN" ] && [ -n "$CODESPACE_NAME" ]; then
+  sudo mkdir -p /etc/cloudpc
+  printf 'CODESPACE_NAME=%s\nGH_TOKEN=%s\n' "$CODESPACE_NAME" "$GITHUB_TOKEN" | sudo tee /etc/cloudpc/env >/dev/null
+  sudo chmod 600 /etc/cloudpc/env
+fi
+sudo rm -f /var/run/xdm.pid
+if ! pgrep -x Xvnc >/dev/null 2>&1; then
+  sudo mkdir -p /var/lib/xdm/authdir/authfiles
+== desk
+ls: cannot access '/home/office/Desktop/': Permission denied
+/home/codespace/Desktop/:
+total 8
+-rwxr-xr-x 1 codespace codespace 265 Dec 20 05:59 关闭云电脑.desktop
+-rwxr-xr-x 1 codespace codespace 183 Dec 18 12:04 应用商店.desktop
