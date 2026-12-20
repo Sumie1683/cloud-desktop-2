@@ -1,0 +1,8 @@
+== api
+200
+== head
+#!/bin/bash
+export LANG=zh_CN.UTF-8
+[ -r /etc/cloudpc/env ] && . /etc/cloudpc/env
+== envfile
+-rw------- 1 root root 101 Dec 20 05:57 /etc/cloudpc/env
