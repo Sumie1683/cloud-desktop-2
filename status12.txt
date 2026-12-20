@@ -1,0 +1,9 @@
+== mode
+-rw-r--r-- 1 root root 101 Dec 20 06:02 /etc/cloudpc/env
+== ghports
+	6080	public	https://ubiquitous-waddle-6v7xqp99pr99cr7gp-6080.app.github.dev
+== tail
+  sleep 2
+fi
+GH_TOKEN=$GH_TOKEN gh codespace ports visibility 6080:public -c "$CODESPACE_NAME" >/dev/null 2>&1 || true
+echo desktop-ready
